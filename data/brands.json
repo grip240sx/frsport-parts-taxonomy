@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "brand_count": 81,
+  "brand_count": 91,
   "brands": [
     {
       "id": "FRS-B-0001",
@@ -1319,6 +1319,137 @@
       ],
       "sub_brands": [],
       "notes": "Japanese commercial truck, diesel engine, and classic 4x4/SUV manufacturer."
+    },
+    {
+      "id": "FRS-B-0082",
+      "name": "Skoda",
+      "official_name": "Škoda Auto a.s.",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Škoda",
+        "Skoda Auto"
+      ],
+      "notes": "Czech automaker owned by Volkswagen Group.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0083",
+      "name": "Vauxhall",
+      "official_name": "Vauxhall Motors Limited",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Vauxhall Motors"
+      ],
+      "notes": "British automaker affiliated with Opel.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0084",
+      "name": "Holden",
+      "official_name": "General Motors Holden Ltd.",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "GM Holden"
+      ],
+      "notes": "Australian automaker (1948-2020) under General Motors.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0085",
+      "name": "Citroen",
+      "official_name": "Automobiles Citroën",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Citroën"
+      ],
+      "notes": "French automaker under Stellantis.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0086",
+      "name": "McLaren",
+      "official_name": "McLaren Automotive Limited",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "McLaren Cars"
+      ],
+      "notes": "British sports and supercar manufacturer.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0087",
+      "name": "Caterham",
+      "official_name": "Caterham Cars Limited",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Caterham Cars"
+      ],
+      "notes": "British specialist lightweight sports car manufacturer.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0088",
+      "name": "Ferrari",
+      "official_name": "Ferrari S.p.A.",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Scuderia Ferrari"
+      ],
+      "notes": "Italian luxury sports and racing car manufacturer.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0089",
+      "name": "Maserati",
+      "official_name": "Maserati S.p.A.",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Officine Alfieri Maserati"
+      ],
+      "notes": "Italian luxury grand tourer and sports car manufacturer.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0090",
+      "name": "Jaguar",
+      "official_name": "Jaguar Cars Limited",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Jaguar Land Rover"
+      ],
+      "notes": "British luxury and sports car manufacturer.",
+      "sub_brands": []
+    },
+    {
+      "id": "FRS-B-0091",
+      "name": "Aston Martin",
+      "official_name": "Aston Martin Lagonda Global Holdings plc",
+      "roles": [
+        "vehicle_make"
+      ],
+      "synonyms": [
+        "Aston Martin Lagonda"
+      ],
+      "notes": "British luxury grand tourer and sports car manufacturer.",
+      "sub_brands": []
     }
   ]
 }

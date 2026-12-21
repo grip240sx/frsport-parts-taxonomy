@@ -2120,6 +2120,582 @@
       "revid": 1387670466,
       "revision_timestamp": "2026-11-25T01:43:05Z",
       "note": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "frs_id": "FRS-V-0353",
+      "title": "SEAT Altea",
+      "url": "https://en.wikipedia.org/wiki/SEAT_Altea",
+      "pageid": 1055725,
+      "revid": 1388356209,
+      "revision_timestamp": "2026-11-27T20:37:57Z",
+      "note": "European compact MPV; Altea XL shares platform and brake families."
+    },
+    {
+      "frs_id": "FRS-V-0354",
+      "title": "SEAT Toledo",
+      "url": "https://en.wikipedia.org/wiki/SEAT_Toledo",
+      "pageid": 1176162,
+      "revid": 1389217696,
+      "revision_timestamp": "2026-12-02T12:21:01Z",
+      "note": "European compact/mid-size sedan and liftback."
+    },
+    {
+      "frs_id": "FRS-V-0355",
+      "title": "SEAT Córdoba",
+      "url": "https://en.wikipedia.org/wiki/SEAT_C%C3%B3rdoba",
+      "pageid": 1533544,
+      "revid": 1391144257,
+      "revision_timestamp": "2026-12-12T17:02:13Z",
+      "note": "European saloon/estate counterpart to the SEAT Ibiza."
+    },
+    {
+      "frs_id": "FRS-V-0356",
+      "title": "SEAT Arosa",
+      "url": "https://en.wikipedia.org/wiki/SEAT_Arosa",
+      "pageid": 1255921,
+      "revid": 1386159232,
+      "revision_timestamp": "2026-11-17T01:03:07Z",
+      "note": "European city car sharing platform with the VW Lupo."
+    },
+    {
+      "frs_id": "FRS-V-0357",
+      "title": "Škoda Octavia",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia",
+      "pageid": 2149354,
+      "revid": 1379946492,
+      "revision_timestamp": "2026-10-12T21:28:02Z",
+      "note": "Modern European liftback and estate (1U/1Z generations)."
+    },
+    {
+      "frs_id": "FRS-V-0358",
+      "title": "Škoda Fabia",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia",
+      "pageid": 1465456,
+      "revid": 1391024737,
+      "revision_timestamp": "2026-12-11T23:26:12Z",
+      "note": "First-generation European supermini."
+    },
+    {
+      "frs_id": "FRS-V-0359",
+      "title": "Škoda Superb",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+      "pageid": 973626,
+      "revid": 1391901638,
+      "revision_timestamp": "2026-12-16T16:12:57Z",
+      "note": "First-generation European flagship saloon."
+    },
+    {
+      "frs_id": "FRS-V-0360",
+      "title": "Škoda Roomster",
+      "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Roomster",
+      "pageid": 5233824,
+      "revid": 1360297837,
+      "revision_timestamp": "2026-06-20T15:09:13Z",
+      "note": "European leisure activity vehicle."
+    },
+    {
+      "frs_id": "FRS-V-0361",
+      "title": "Vauxhall Chevette",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Chevette",
+      "pageid": 232200,
+      "revid": 1374677804,
+      "revision_timestamp": "2026-09-13T13:22:58Z",
+      "note": "British compact car on the GM T-car platform."
+    },
+    {
+      "frs_id": "FRS-V-0362",
+      "title": "Opel Speedster",
+      "url": "https://en.wikipedia.org/wiki/Opel_Speedster",
+      "pageid": 1032561,
+      "revid": 1391553204,
+      "revision_timestamp": "2026-12-15T00:06:12Z",
+      "note": "Mid-engine roadster based on the Lotus Elise chassis."
+    },
+    {
+      "frs_id": "FRS-V-0363",
+      "title": "Opel Sintra",
+      "url": "https://en.wikipedia.org/wiki/Opel_Sintra",
+      "pageid": 806274,
+      "revid": 1388249499,
+      "revision_timestamp": "2026-11-27T07:28:55Z",
+      "note": "European-market GM U-body MPV."
+    },
+    {
+      "frs_id": "FRS-V-0364",
+      "title": "Opel Tigra",
+      "url": "https://en.wikipedia.org/wiki/Opel_Tigra",
+      "pageid": 883804,
+      "revid": 1392479600,
+      "revision_timestamp": "2026-12-20T04:01:24Z",
+      "note": "European compact coupe and retractable hardtop."
+    },
+    {
+      "frs_id": "FRS-V-0365",
+      "title": "Opel Antara",
+      "url": "https://en.wikipedia.org/wiki/Opel_Antara",
+      "pageid": 2673631,
+      "revid": 1373342520,
+      "revision_timestamp": "2026-09-05T12:51:07Z",
+      "note": "European compact crossover SUV on GM Theta platform."
+    },
+    {
+      "frs_id": "FRS-V-0366",
+      "title": "Opel Signum",
+      "url": "https://en.wikipedia.org/wiki/Opel_Signum",
+      "pageid": 4597453,
+      "revid": 1337693696,
+      "revision_timestamp": "2026-02-10T23:22:46Z",
+      "note": "European large hatchback on extended Epsilon platform."
+    },
+    {
+      "frs_id": "FRS-V-0367",
+      "title": "Opel Vectra",
+      "url": "https://en.wikipedia.org/wiki/Opel_Vectra",
+      "pageid": 374939,
+      "revid": 1392029907,
+      "revision_timestamp": "2026-12-17T08:55:22Z",
+      "note": "British/European mid-size family car."
+    },
+    {
+      "frs_id": "FRS-V-0368",
+      "title": "Vauxhall Astra",
+      "url": "https://en.wikipedia.org/wiki/Vauxhall_Astra",
+      "pageid": 234725,
+      "revid": 1392623373,
+      "revision_timestamp": "2026-12-21T02:58:40Z",
+      "note": "British/European compact hatchback, saloon, and estate."
+    },
+    {
+      "frs_id": "FRS-V-0369",
+      "title": "Opel Zafira",
+      "url": "https://en.wikipedia.org/wiki/Opel_Zafira",
+      "pageid": 535201,
+      "revid": 1388162003,
+      "revision_timestamp": "2026-11-26T21:29:22Z",
+      "note": "European compact MPV."
+    },
+    {
+      "frs_id": "FRS-V-0370",
+      "title": "Opel Combo",
+      "url": "https://en.wikipedia.org/wiki/Opel_Combo",
+      "pageid": 4629710,
+      "revid": 1386930735,
+      "revision_timestamp": "2026-11-21T14:35:45Z",
+      "note": "European compact panel van and leisure activity vehicle."
+    },
+    {
+      "frs_id": "FRS-V-0371",
+      "title": "Opel Meriva",
+      "url": "https://en.wikipedia.org/wiki/Opel_Meriva",
+      "pageid": 1533370,
+      "revid": 1388255138,
+      "revision_timestamp": "2026-11-27T08:10:39Z",
+      "note": "European mini MPV on Opel Corsa platform."
+    },
+    {
+      "frs_id": "FRS-V-0372",
+      "title": "Holden Monaro",
+      "url": "https://en.wikipedia.org/wiki/Holden_Monaro",
+      "pageid": 643753,
+      "revid": 1389892371,
+      "revision_timestamp": "2026-12-06T08:22:50Z",
+      "note": "Australian-market V2 coupe exported as the US Pontiac GTO and UK Vauxhall Monaro."
+    },
+    {
+      "frs_id": "FRS-V-0373",
+      "title": "Holden Commodore",
+      "url": "https://en.wikipedia.org/wiki/Holden_Commodore",
+      "pageid": 305472,
+      "revid": 1392029997,
+      "revision_timestamp": "2026-12-17T08:56:24Z",
+      "note": "Australian-market GM rear-wheel-drive sedan and wagon lineage (VB through VF)."
+    },
+    {
+      "frs_id": "FRS-V-0374",
+      "title": "Caterham 7",
+      "url": "https://en.wikipedia.org/wiki/Caterham_7",
+      "pageid": 654947,
+      "revid": 1373455521,
+      "revision_timestamp": "2026-09-06T02:25:55Z",
+      "note": "British lightweight sports and track car continuing the Lotus Seven lineage."
+    },
+    {
+      "frs_id": "FRS-V-0375",
+      "title": "Citroën ZX",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_ZX",
+      "pageid": 148445,
+      "revid": 1380903820,
+      "revision_timestamp": "2026-10-18T17:36:21Z",
+      "note": "French compact hatchback and estate."
+    },
+    {
+      "frs_id": "FRS-V-0376",
+      "title": "Citroën Saxo",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo",
+      "pageid": 300519,
+      "revid": 1373619003,
+      "revision_timestamp": "2026-09-06T23:17:32Z",
+      "note": "French supermini including VTS/VTR performance trims."
+    },
+    {
+      "frs_id": "FRS-V-0377",
+      "title": "Peugeot 305",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_305",
+      "pageid": 1958074,
+      "revid": 1381013671,
+      "revision_timestamp": "2026-10-19T12:54:52Z",
+      "note": "French mid-size family saloon and estate."
+    },
+    {
+      "frs_id": "FRS-V-0378",
+      "title": "Peugeot 306",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_306",
+      "pageid": 8222288,
+      "revid": 1390525968,
+      "revision_timestamp": "2026-12-09T19:27:18Z",
+      "note": "French small family car including GTI-6 and Rallye trims."
+    },
+    {
+      "frs_id": "FRS-V-0379",
+      "title": "Peugeot 206",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_206",
+      "pageid": 750840,
+      "revid": 1388253465,
+      "revision_timestamp": "2026-11-27T08:03:58Z",
+      "note": "French supermini including GTI and RC trims."
+    },
+    {
+      "frs_id": "FRS-V-0380",
+      "title": "Peugeot 307",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_307",
+      "pageid": 750632,
+      "revid": 1380622488,
+      "revision_timestamp": "2026-10-16T22:09:20Z",
+      "note": "French compact car."
+    },
+    {
+      "frs_id": "FRS-V-0381",
+      "title": "Renault Mégane",
+      "url": "https://en.wikipedia.org/wiki/Renault_M%C3%A9gane",
+      "pageid": 576403,
+      "revid": 1392490515,
+      "revision_timestamp": "2026-12-20T06:12:02Z",
+      "note": "French compact car (Megane I and II)."
+    },
+    {
+      "frs_id": "FRS-V-0382",
+      "title": "Fiat 127",
+      "url": "https://en.wikipedia.org/wiki/Fiat_127",
+      "pageid": 478355,
+      "revid": 1384061212,
+      "revision_timestamp": "2026-11-06T09:58:43Z",
+      "note": "Italian supermini car."
+    },
+    {
+      "frs_id": "FRS-V-0383",
+      "title": "Fiat Barchetta",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Barchetta",
+      "pageid": 2476844,
+      "revid": 1341512378,
+      "revision_timestamp": "2026-03-03T16:24:55Z",
+      "note": "Italian two-seat roadster based on the Fiat Punto."
+    },
+    {
+      "frs_id": "FRS-V-0384",
+      "title": "Fiat Coupé",
+      "url": "https://en.wikipedia.org/wiki/Fiat_Coup%C3%A9",
+      "pageid": 922205,
+      "revid": 1390899553,
+      "revision_timestamp": "2026-12-11T10:14:24Z",
+      "note": "Italian front-wheel-drive sports coupe including 20V Turbo."
+    },
+    {
+      "frs_id": "FRS-V-0385",
+      "title": "Lotus Excel",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Excel",
+      "pageid": 1644897,
+      "revid": 1337461228,
+      "revision_timestamp": "2026-02-09T16:29:34Z",
+      "note": "British 2+2 sports car."
+    },
+    {
+      "frs_id": "FRS-V-0386",
+      "title": "Lotus Cortina",
+      "url": "https://en.wikipedia.org/wiki/Lotus_Cortina",
+      "pageid": 818796,
+      "revid": 1385903047,
+      "revision_timestamp": "2026-11-15T22:05:01Z",
+      "note": "British high-performance sports saloon."
+    },
+    {
+      "frs_id": "FRS-V-0387",
+      "title": "McLaren F1",
+      "url": "https://en.wikipedia.org/wiki/McLaren_F1",
+      "pageid": 420183,
+      "revid": 1392422962,
+      "revision_timestamp": "2026-12-19T20:07:43Z",
+      "note": "British mid-engine V12 sports car and Le Mans winner."
+    },
+    {
+      "frs_id": "FRS-V-0388",
+      "title": "Ferrari 250",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_250",
+      "pageid": 1199804,
+      "revid": 1392616199,
+      "revision_timestamp": "2026-12-21T02:17:24Z",
+      "note": "Classic Italian front-engine V12 grand tourer and racing family."
+    },
+    {
+      "frs_id": "FRS-V-0389",
+      "title": "Ferrari 275",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_275",
+      "pageid": 1178429,
+      "revid": 1390373989,
+      "revision_timestamp": "2026-12-09T03:36:35Z",
+      "note": "Classic Italian V12 grand tourer."
+    },
+    {
+      "frs_id": "FRS-V-0390",
+      "title": "Ferrari 330",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_330",
+      "pageid": 1878356,
+      "revid": 1392647585,
+      "revision_timestamp": "2026-12-21T06:34:18Z",
+      "note": "Classic Italian V12 coupe, spider, and 2+2 series."
+    },
+    {
+      "frs_id": "FRS-V-0391",
+      "title": "Ferrari 365",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_365",
+      "pageid": 1896158,
+      "revid": 1392647298,
+      "revision_timestamp": "2026-12-21T06:30:33Z",
+      "note": "Classic Italian V12 grand tourer family."
+    },
+    {
+      "frs_id": "FRS-V-0392",
+      "title": "Ferrari 308 GTB/GTS",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS",
+      "pageid": 1178093,
+      "revid": 1389214493,
+      "revision_timestamp": "2026-12-02T11:39:33Z",
+      "note": "Mid-engine V8 sports car."
+    },
+    {
+      "frs_id": "FRS-V-0393",
+      "title": "Ferrari 365 GT4 2+2, 400 and 412",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_365_GT4_2%2B2,_400_and_412",
+      "pageid": 1182145,
+      "revid": 1383252856,
+      "revision_timestamp": "2026-11-01T19:27:13Z",
+      "note": "Front-engine V12 2+2 grand tourer."
+    },
+    {
+      "frs_id": "FRS-V-0394",
+      "title": "Ferrari 288 GTO",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_288_GTO",
+      "pageid": 4025259,
+      "revid": 1387246699,
+      "revision_timestamp": "2026-11-23T04:02:14Z",
+      "note": "Twin-turbo V8 homologation sports car."
+    },
+    {
+      "frs_id": "FRS-V-0395",
+      "title": "Ferrari Berlinetta Boxer",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Berlinetta_Boxer",
+      "pageid": 615955,
+      "revid": 1370558745,
+      "revision_timestamp": "2026-08-21T20:53:56Z",
+      "note": "Mid-engine flat-12 sports car."
+    },
+    {
+      "frs_id": "FRS-V-0396",
+      "title": "Ferrari Testarossa",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_Testarossa",
+      "pageid": 563363,
+      "revid": 1381693263,
+      "revision_timestamp": "2026-10-24T04:48:44Z",
+      "note": "Final evolution of the Testarossa flat-12 platform."
+    },
+    {
+      "frs_id": "FRS-V-0397",
+      "title": "Ferrari F355",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F355",
+      "pageid": 1097006,
+      "revid": 1384040030,
+      "revision_timestamp": "2026-11-06T07:28:50Z",
+      "note": "Mid-engine V8 sports car."
+    },
+    {
+      "frs_id": "FRS-V-0398",
+      "title": "Maserati Biturbo",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "pageid": 3209600,
+      "revid": 1389205765,
+      "revision_timestamp": "2026-12-02T09:36:27Z",
+      "note": "Biturbo coupe evolution series."
+    },
+    {
+      "frs_id": "FRS-V-0399",
+      "title": "Maserati Biturbo",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "pageid": 3209600,
+      "revid": 1389205765,
+      "revision_timestamp": "2026-12-02T09:36:27Z",
+      "note": "Long-wheelbase Biturbo luxury coupe."
+    },
+    {
+      "frs_id": "FRS-V-0400",
+      "title": "Maserati Biturbo",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "pageid": 3209600,
+      "revid": 1389205765,
+      "revision_timestamp": "2026-12-02T09:36:27Z",
+      "note": "Biturbo four-door sports saloon."
+    },
+    {
+      "frs_id": "FRS-V-0401",
+      "title": "Maserati Karif",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Karif",
+      "pageid": 7899862,
+      "revid": 1333903335,
+      "revision_timestamp": "2026-01-20T11:26:14Z",
+      "note": "Limited-production short-wheelbase Biturbo coupe."
+    },
+    {
+      "frs_id": "FRS-V-0402",
+      "title": "Maserati Biturbo",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Biturbo",
+      "pageid": 3209600,
+      "revid": 1389205765,
+      "revision_timestamp": "2026-12-02T09:36:27Z",
+      "note": "Twin-turbo V6 executive coupe and saloon family."
+    },
+    {
+      "frs_id": "FRS-V-0403",
+      "title": "Maserati Indy",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Indy",
+      "pageid": 7423346,
+      "revid": 1389200916,
+      "revision_timestamp": "2026-12-02T08:44:49Z",
+      "note": "Four-seat fastback V8 grand tourer."
+    },
+    {
+      "frs_id": "FRS-V-0404",
+      "title": "Maserati Khamsin",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Khamsin",
+      "pageid": 3209450,
+      "revid": 1389273956,
+      "revision_timestamp": "2026-12-02T20:05:44Z",
+      "note": "Front-engine V8 grand tourer."
+    },
+    {
+      "frs_id": "FRS-V-0405",
+      "title": "Maserati Sebring",
+      "url": "https://en.wikipedia.org/wiki/Maserati_Sebring",
+      "pageid": 7803849,
+      "revid": 1371251833,
+      "revision_timestamp": "2026-08-25T12:57:54Z",
+      "note": "2+2 grand touring coupe based on the 3500 GT."
+    },
+    {
+      "frs_id": "FRS-V-0406",
+      "title": "Jaguar Mark 2",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_Mark_2",
+      "pageid": 2927131,
+      "revid": 1386982520,
+      "revision_timestamp": "2026-11-21T20:58:52Z",
+      "note": "Classic British mid-size sports saloon."
+    },
+    {
+      "frs_id": "FRS-V-0407",
+      "title": "Jaguar Mark IX",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_Mark_IX",
+      "pageid": 1992545,
+      "revid": 1378802514,
+      "revision_timestamp": "2026-10-06T05:19:33Z",
+      "note": "Classic British four-door luxury saloon."
+    },
+    {
+      "frs_id": "FRS-V-0408",
+      "title": "Jaguar XJS",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJS",
+      "pageid": 885672,
+      "revid": 1391026335,
+      "revision_timestamp": "2026-12-11T23:32:40Z",
+      "note": "British luxury grand tourer including XJSC targa and XJRS variants."
+    },
+    {
+      "frs_id": "FRS-V-0409",
+      "title": "Aston Martin DB5",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+      "pageid": 1002298,
+      "revid": 1386567544,
+      "revision_timestamp": "2026-11-19T05:14:38Z",
+      "note": "Classic British grand tourer."
+    },
+    {
+      "frs_id": "FRS-V-0410",
+      "title": "Mercedes-Benz 300 SL",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL",
+      "pageid": 611005,
+      "revid": 1390094172,
+      "revision_timestamp": "2026-12-07T12:51:40Z",
+      "note": "Classic gullwing coupe and roadster."
+    },
+    {
+      "frs_id": "FRS-V-0411",
+      "title": "BMW E9",
+      "url": "https://en.wikipedia.org/wiki/BMW_E9",
+      "pageid": 1531607,
+      "revid": 1370908796,
+      "revision_timestamp": "2026-08-23T17:41:21Z",
+      "note": "Classic German grand touring coupe series."
+    },
+    {
+      "frs_id": "FRS-V-0412",
+      "title": "Volvo Amazon",
+      "url": "https://en.wikipedia.org/wiki/Volvo_Amazon",
+      "pageid": 239929,
+      "revid": 1388925165,
+      "revision_timestamp": "2026-11-30T23:04:16Z",
+      "note": "Classic Swedish mid-size car."
+    },
+    {
+      "frs_id": "FRS-V-0413",
+      "title": "Hyundai Pony",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Pony",
+      "pageid": 1234351,
+      "revid": 1375762219,
+      "revision_timestamp": "2026-09-19T22:32:47Z",
+      "note": "Compact rear-wheel-drive car sold in Canada, Europe, and Korea."
+    },
+    {
+      "frs_id": "FRS-V-0414",
+      "title": "Nissan Sunny",
+      "url": "https://en.wikipedia.org/wiki/Nissan_Sunny",
+      "pageid": 1008081,
+      "revid": 1391936102,
+      "revision_timestamp": "2026-12-16T21:07:10Z",
+      "note": "B310 generation compact car (marketed as Datsun 210 in North America)."
+    },
+    {
+      "frs_id": "FRS-V-0415",
+      "title": "Porsche 356",
+      "url": "https://en.wikipedia.org/wiki/Porsche_356",
+      "pageid": 24626,
+      "revid": 1387246287,
+      "revision_timestamp": "2026-11-23T04:00:04Z",
+      "note": "First series-production Porsche sports car."
+    },
+    {
+      "frs_id": "FRS-V-0416",
+      "title": "Porsche 914",
+      "url": "https://en.wikipedia.org/wiki/Porsche_914",
+      "pageid": 37419,
+      "revid": 1392554082,
+      "revision_timestamp": "2026-12-20T18:35:17Z",
+      "note": "Mid-engine targa sports car co-developed with Volkswagen."
     }
   ]
 }
