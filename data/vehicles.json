@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 352,
+  "vehicle_count": 419,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -22242,6 +22242,2667 @@
         "UK"
       ],
       "notes": "Body-on-frame SUV known as Isuzu Bighorn (Irmscher/Lotus trims) in Japan."
+    },
+    {
+      "id": "FRS-V-0353",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Altea",
+      "synonyms": [
+        "SEAT Altea",
+        "Altea XL"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "European compact MPV; Altea XL shares platform and brake families."
+    },
+    {
+      "id": "FRS-V-0354",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Toledo",
+      "synonyms": [
+        "SEAT Toledo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "European compact/mid-size sedan and liftback."
+    },
+    {
+      "id": "FRS-V-0355",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Cordoba",
+      "synonyms": [
+        "SEAT Córdoba"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "European saloon/estate counterpart to the SEAT Ibiza."
+    },
+    {
+      "id": "FRS-V-0356",
+      "make": {
+        "id": "FRS-B-0075",
+        "name": "SEAT"
+      },
+      "name": "Arosa",
+      "synonyms": [
+        "SEAT Arosa"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "European city car sharing platform with the VW Lupo."
+    },
+    {
+      "id": "FRS-V-0357",
+      "make": {
+        "id": "FRS-B-0082",
+        "name": "Skoda"
+      },
+      "name": "Octavia",
+      "synonyms": [
+        "Škoda Octavia",
+        "Skoda Octavia"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Modern European liftback and estate (1U/1Z generations)."
+    },
+    {
+      "id": "FRS-V-0358",
+      "make": {
+        "id": "FRS-B-0082",
+        "name": "Skoda"
+      },
+      "name": "Fabia",
+      "synonyms": [
+        "Škoda Fabia",
+        "Skoda Fabia"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "First-generation European supermini."
+    },
+    {
+      "id": "FRS-V-0359",
+      "make": {
+        "id": "FRS-B-0082",
+        "name": "Skoda"
+      },
+      "name": "Superb",
+      "synonyms": [
+        "Škoda Superb",
+        "Skoda Superb"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "First-generation European flagship saloon."
+    },
+    {
+      "id": "FRS-V-0360",
+      "make": {
+        "id": "FRS-B-0082",
+        "name": "Skoda"
+      },
+      "name": "Roomster",
+      "synonyms": [
+        "Škoda Roomster",
+        "Skoda Roomster"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "European leisure activity vehicle."
+    },
+    {
+      "id": "FRS-V-0361",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Chevette",
+      "synonyms": [
+        "Vauxhall Chevette"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum",
+        "rwd"
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "British compact car on the GM T-car platform."
+    },
+    {
+      "id": "FRS-V-0362",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "VX220",
+      "synonyms": [
+        "Opel Speedster",
+        "Vauxhall VX220"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "Mid-engine roadster based on the Lotus Elise chassis."
+    },
+    {
+      "id": "FRS-V-0363",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Sintra",
+      "synonyms": [
+        "Opel Sintra"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European-market GM U-body MPV."
+    },
+    {
+      "id": "FRS-V-0364",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Tigra",
+      "synonyms": [
+        "Opel Tigra"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European compact coupe and retractable hardtop."
+    },
+    {
+      "id": "FRS-V-0365",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Antara",
+      "synonyms": [
+        "Opel Antara"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "traits": [
+        "awd",
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European compact crossover SUV on GM Theta platform."
+    },
+    {
+      "id": "FRS-V-0366",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Signum",
+      "synonyms": [
+        "Opel Signum"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European large hatchback on extended Epsilon platform."
+    },
+    {
+      "id": "FRS-V-0367",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Vectra",
+      "synonyms": [
+        "Opel Vectra"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "British/European mid-size family car."
+    },
+    {
+      "id": "FRS-V-0368",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Astra",
+      "synonyms": [
+        "Opel Astra"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "British/European compact hatchback, saloon, and estate."
+    },
+    {
+      "id": "FRS-V-0369",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Zafira",
+      "synonyms": [
+        "Opel Zafira"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European compact MPV."
+    },
+    {
+      "id": "FRS-V-0370",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Combo",
+      "synonyms": [
+        "Opel Combo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European compact panel van and leisure activity vehicle."
+    },
+    {
+      "id": "FRS-V-0371",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Meriva",
+      "synonyms": [
+        "Opel Meriva"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK",
+        "EU"
+      ],
+      "notes": "European mini MPV on Opel Corsa platform."
+    },
+    {
+      "id": "FRS-V-0372",
+      "make": {
+        "id": "FRS-B-0084",
+        "name": "Holden"
+      },
+      "name": "Monaro",
+      "synonyms": [
+        "Holden Monaro",
+        "Vauxhall Monaro"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "notes": "Australian-market V2 coupe exported as the US Pontiac GTO and UK Vauxhall Monaro."
+    },
+    {
+      "id": "FRS-V-0373",
+      "make": {
+        "id": "FRS-B-0084",
+        "name": "Holden"
+      },
+      "name": "Commodore",
+      "synonyms": [
+        "Holden Commodore"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "Australian-market GM rear-wheel-drive sedan and wagon lineage (VB through VF)."
+    },
+    {
+      "id": "FRS-V-0374",
+      "make": {
+        "id": "FRS-B-0087",
+        "name": "Caterham"
+      },
+      "name": "7",
+      "synonyms": [
+        "Caterham Super Seven",
+        "Caterham Seven"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US",
+        "TRACK"
+      ],
+      "notes": "British lightweight sports and track car continuing the Lotus Seven lineage."
+    },
+    {
+      "id": "FRS-V-0375",
+      "make": {
+        "id": "FRS-B-0085",
+        "name": "Citroen"
+      },
+      "name": "ZX",
+      "synonyms": [
+        "Citroën ZX"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French compact hatchback and estate."
+    },
+    {
+      "id": "FRS-V-0376",
+      "make": {
+        "id": "FRS-B-0085",
+        "name": "Citroen"
+      },
+      "name": "Saxo",
+      "synonyms": [
+        "Citroën Saxo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French supermini including VTS/VTR performance trims."
+    },
+    {
+      "id": "FRS-V-0377",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "305",
+      "synonyms": [
+        "Peugeot 305"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French mid-size family saloon and estate."
+    },
+    {
+      "id": "FRS-V-0378",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "306",
+      "synonyms": [
+        "Peugeot 306"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French small family car including GTI-6 and Rallye trims."
+    },
+    {
+      "id": "FRS-V-0379",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "206",
+      "synonyms": [
+        "Peugeot 206"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French supermini including GTI and RC trims."
+    },
+    {
+      "id": "FRS-V-0380",
+      "make": {
+        "id": "FRS-B-0074",
+        "name": "Peugeot"
+      },
+      "name": "307",
+      "synonyms": [
+        "Peugeot 307"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French compact car."
+    },
+    {
+      "id": "FRS-V-0381",
+      "make": {
+        "id": "FRS-B-0073",
+        "name": "Renault"
+      },
+      "name": "Megane",
+      "synonyms": [
+        "Renault Mégane"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "French compact car (Megane I and II)."
+    },
+    {
+      "id": "FRS-V-0382",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "127",
+      "synonyms": [
+        "Fiat 127"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Italian supermini car."
+    },
+    {
+      "id": "FRS-V-0383",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Barchetta",
+      "synonyms": [
+        "Fiat Barchetta"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Italian two-seat roadster based on the Fiat Punto."
+    },
+    {
+      "id": "FRS-V-0384",
+      "make": {
+        "id": "FRS-B-0072",
+        "name": "Fiat"
+      },
+      "name": "Coupe",
+      "synonyms": [
+        "Fiat Coupé",
+        "Coupé Fiat"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000
+      ],
+      "traits": [
+        "coil_spring",
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Italian front-wheel-drive sports coupe including 20V Turbo."
+    },
+    {
+      "id": "FRS-V-0385",
+      "make": {
+        "id": "FRS-B-0070",
+        "name": "Lotus"
+      },
+      "name": "Excel",
+      "synonyms": [
+        "Lotus Excel",
+        "Type 89"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "British 2+2 sports car."
+    },
+    {
+      "id": "FRS-V-0386",
+      "make": {
+        "id": "FRS-B-0070",
+        "name": "Lotus"
+      },
+      "name": "Cortina",
+      "synonyms": [
+        "Lotus Cortina",
+        "Ford Cortina Lotus"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "British high-performance sports saloon."
+    },
+    {
+      "id": "FRS-V-0387",
+      "make": {
+        "id": "FRS-B-0086",
+        "name": "McLaren"
+      },
+      "name": "F1",
+      "synonyms": [
+        "McLaren F1"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US",
+        "JP",
+        "TRACK"
+      ],
+      "notes": "British mid-engine V12 sports car and Le Mans winner."
+    },
+    {
+      "id": "FRS-V-0388",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "250",
+      "synonyms": [
+        "Ferrari 250 GT",
+        "Ferrari 250 GTO"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "TRACK"
+      ],
+      "notes": "Classic Italian front-engine V12 grand tourer and racing family."
+    },
+    {
+      "id": "FRS-V-0389",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "275",
+      "synonyms": [
+        "Ferrari 275 GTB",
+        "Ferrari 275 GTS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1964,
+        1965,
+        1966,
+        1967,
+        1968
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic Italian V12 grand tourer."
+    },
+    {
+      "id": "FRS-V-0390",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "330",
+      "synonyms": [
+        "Ferrari 330 GT",
+        "Ferrari 330 GTC"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic Italian V12 coupe, spider, and 2+2 series."
+    },
+    {
+      "id": "FRS-V-0391",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "365",
+      "synonyms": [
+        "Ferrari 365 GT",
+        "Ferrari 365 GTC/4",
+        "Ferrari 365 GTB/4"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic Italian V12 grand tourer family."
+    },
+    {
+      "id": "FRS-V-0392",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "308",
+      "synonyms": [
+        "Ferrari 308 GTB",
+        "Ferrari 308 GTS"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Mid-engine V8 sports car."
+    },
+    {
+      "id": "FRS-V-0393",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "400",
+      "synonyms": [
+        "Ferrari 400",
+        "Ferrari 400i"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Front-engine V12 2+2 grand tourer."
+    },
+    {
+      "id": "FRS-V-0394",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "288 GTO",
+      "synonyms": [
+        "Ferrari 288 GTO",
+        "Ferrari GTO"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "TRACK"
+      ],
+      "notes": "Twin-turbo V8 homologation sports car."
+    },
+    {
+      "id": "FRS-V-0395",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "512 BB",
+      "synonyms": [
+        "Ferrari 512 BB",
+        "Ferrari Berlinetta Boxer"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "JP"
+      ],
+      "notes": "Mid-engine flat-12 sports car."
+    },
+    {
+      "id": "FRS-V-0396",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "F512 M",
+      "synonyms": [
+        "Ferrari F512 M"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Final evolution of the Testarossa flat-12 platform."
+    },
+    {
+      "id": "FRS-V-0397",
+      "make": {
+        "id": "FRS-B-0088",
+        "name": "Ferrari"
+      },
+      "name": "F355",
+      "synonyms": [
+        "Ferrari F355",
+        "F355 Berlinetta",
+        "F355 Spider"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US",
+        "JP"
+      ],
+      "notes": "Mid-engine V8 sports car."
+    },
+    {
+      "id": "FRS-V-0398",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "222",
+      "synonyms": [
+        "Maserati 222"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Biturbo coupe evolution series."
+    },
+    {
+      "id": "FRS-V-0399",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "228",
+      "synonyms": [
+        "Maserati 228"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Long-wheelbase Biturbo luxury coupe."
+    },
+    {
+      "id": "FRS-V-0400",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "422",
+      "synonyms": [
+        "Maserati 422"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Biturbo four-door sports saloon."
+    },
+    {
+      "id": "FRS-V-0401",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "Karif",
+      "synonyms": [
+        "Maserati Karif"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Limited-production short-wheelbase Biturbo coupe."
+    },
+    {
+      "id": "FRS-V-0402",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "Biturbo",
+      "synonyms": [
+        "Maserati Biturbo"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_disc",
+        "rwd",
+        "turbocharged"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Twin-turbo V6 executive coupe and saloon family."
+    },
+    {
+      "id": "FRS-V-0403",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "Indy",
+      "synonyms": [
+        "Maserati Indy"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Four-seat fastback V8 grand tourer."
+    },
+    {
+      "id": "FRS-V-0404",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "Khamsin",
+      "synonyms": [
+        "Maserati Khamsin"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Front-engine V8 grand tourer."
+    },
+    {
+      "id": "FRS-V-0405",
+      "make": {
+        "id": "FRS-B-0089",
+        "name": "Maserati"
+      },
+      "name": "Sebring",
+      "synonyms": [
+        "Maserati Sebring"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "2+2 grand touring coupe based on the 3500 GT."
+    },
+    {
+      "id": "FRS-V-0406",
+      "make": {
+        "id": "FRS-B-0090",
+        "name": "Jaguar"
+      },
+      "name": "Mark 2",
+      "synonyms": [
+        "Jaguar MK II",
+        "Jaguar Mk2"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "Classic British mid-size sports saloon."
+    },
+    {
+      "id": "FRS-V-0407",
+      "make": {
+        "id": "FRS-B-0090",
+        "name": "Jaguar"
+      },
+      "name": "Mark IX",
+      "synonyms": [
+        "Jaguar MK IX"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1958,
+        1959,
+        1960,
+        1961
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "Classic British four-door luxury saloon."
+    },
+    {
+      "id": "FRS-V-0408",
+      "make": {
+        "id": "FRS-B-0090",
+        "name": "Jaguar"
+      },
+      "name": "XJS",
+      "synonyms": [
+        "Jaguar XJ-S",
+        "Jaguar XJRS",
+        "Jaguar XJSC"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "British luxury grand tourer including XJSC targa and XJRS variants."
+    },
+    {
+      "id": "FRS-V-0409",
+      "make": {
+        "id": "FRS-B-0091",
+        "name": "Aston Martin"
+      },
+      "name": "DB5",
+      "synonyms": [
+        "Aston Martin DB5"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1963,
+        1964,
+        1965
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "UK",
+        "EU",
+        "US"
+      ],
+      "notes": "Classic British grand tourer."
+    },
+    {
+      "id": "FRS-V-0410",
+      "make": {
+        "id": "FRS-B-0022",
+        "name": "Mercedes"
+      },
+      "name": "300 SL",
+      "synonyms": [
+        "Mercedes-Benz 300SL",
+        "W198"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic gullwing coupe and roadster."
+    },
+    {
+      "id": "FRS-V-0411",
+      "make": {
+        "id": "FRS-B-0019",
+        "name": "BMW"
+      },
+      "name": "E9",
+      "synonyms": [
+        "BMW 3.0 CS",
+        "BMW 3.0CSA",
+        "BMW 3.0 CSi",
+        "BMW 3.0 CSL"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic German grand touring coupe series."
+    },
+    {
+      "id": "FRS-V-0412",
+      "make": {
+        "id": "FRS-B-0032",
+        "name": "Volvo"
+      },
+      "name": "Amazon",
+      "synonyms": [
+        "Volvo 122S",
+        "Volvo 120 Series"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Classic Swedish mid-size car."
+    },
+    {
+      "id": "FRS-V-0413",
+      "make": {
+        "id": "FRS-B-0029",
+        "name": "Hyundai"
+      },
+      "name": "Pony",
+      "synonyms": [
+        "Hyundai Pony"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum",
+        "rwd"
+      ],
+      "markets": [
+        "CA",
+        "EU",
+        "UK"
+      ],
+      "notes": "Compact rear-wheel-drive car sold in Canada, Europe, and Korea."
+    },
+    {
+      "id": "FRS-V-0414",
+      "make": {
+        "id": "FRS-B-0003",
+        "name": "Nissan"
+      },
+      "name": "Sunny",
+      "synonyms": [
+        "Nissan B310",
+        "Datsun 210",
+        "Datsun 120Y",
+        "B310"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "piston",
+        "rear_drum",
+        "rwd"
+      ],
+      "markets": [
+        "JP",
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "B310 generation compact car (marketed as Datsun 210 in North America)."
+    },
+    {
+      "id": "FRS-V-0415",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "356",
+      "synonyms": [
+        "Porsche 356A",
+        "Porsche 356B",
+        "Porsche 356C"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "First series-production Porsche sports car."
+    },
+    {
+      "id": "FRS-V-0416",
+      "make": {
+        "id": "FRS-B-0021",
+        "name": "Porsche"
+      },
+      "name": "914",
+      "synonyms": [
+        "Porsche 914-4",
+        "Porsche 914-6",
+        "VW-Porsche 914"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976
+      ],
+      "traits": [
+        "coil_spring",
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rear_disc",
+        "rwd"
+      ],
+      "markets": [
+        "EU",
+        "UK",
+        "US"
+      ],
+      "notes": "Mid-engine targa sports car co-developed with Volkswagen."
+    },
+    {
+      "id": "FRS-V-0417",
+      "make": {
+        "id": "FRS-B-0085",
+        "name": "Citroen"
+      },
+      "name": "BX",
+      "synonyms": [
+        "Citroën BX",
+        "Citroen BX 16",
+        "Citroen BX 19",
+        "Citroen B Series"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Large family hatchback and estate built by Citroën (en.wikipedia.org:Citroën BX, pageid=534649, revid=1391976152, CC BY-SA 4.0)."
+    },
+    {
+      "id": "FRS-V-0418",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Corsa",
+      "synonyms": [
+        "Vauxhall Corsa B",
+        "Vauxhall Corsa C",
+        "Vauxhall Corsa D",
+        "Vauxhall Corsa VXR"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "UK-market supermini equivalent to Opel Corsa B/C/D (en.wikipedia.org:Opel Corsa, pageid=31410894, revid=1391748724, CC BY-SA 4.0)."
+    },
+    {
+      "id": "FRS-V-0419",
+      "make": {
+        "id": "FRS-B-0092",
+        "name": "TVR"
+      },
+      "name": "Cerbera",
+      "synonyms": [
+        "TVR Cerbera 4.2",
+        "TVR Cerbera 4.5",
+        "TVR Cerbera Speed Six"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rwd"
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "British 2+2 coupe sports car built 1996-2006 (en.wikipedia.org:TVR Cerbera, pageid=4610275, revid=1391313120, CC BY-SA 4.0)."
     }
   ]
 }
