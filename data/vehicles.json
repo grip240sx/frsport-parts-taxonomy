@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "homepage": "https://taxonomy.frsport.com",
   "repository": "https://github.com/frsport/frsport-parts-taxonomy",
-  "vehicle_count": 416,
+  "vehicle_count": 419,
   "vehicles": [
     {
       "id": "FRS-V-0001",
@@ -24782,6 +24782,127 @@
         "US"
       ],
       "notes": "Mid-engine targa sports car co-developed with Volkswagen."
+    },
+    {
+      "id": "FRS-V-0417",
+      "make": {
+        "id": "FRS-B-0085",
+        "name": "Citroen"
+      },
+      "name": "BX",
+      "synonyms": [
+        "Citroën BX",
+        "Citroen BX 16",
+        "Citroen BX 19",
+        "Citroen B Series"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994
+      ],
+      "traits": [
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "EU",
+        "UK"
+      ],
+      "notes": "Large family hatchback and estate built by Citroën (en.wikipedia.org:Citroën BX, pageid=534649, revid=1391976152, CC BY-SA 4.0)."
+    },
+    {
+      "id": "FRS-V-0418",
+      "make": {
+        "id": "FRS-B-0083",
+        "name": "Vauxhall"
+      },
+      "name": "Corsa",
+      "synonyms": [
+        "Vauxhall Corsa B",
+        "Vauxhall Corsa C",
+        "Vauxhall Corsa D",
+        "Vauxhall Corsa VXR"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "traits": [
+        "fwd",
+        "gasoline",
+        "manual",
+        "piston"
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "UK-market supermini equivalent to Opel Corsa B/C/D (en.wikipedia.org:Opel Corsa, pageid=31410894, revid=1391748724, CC BY-SA 4.0)."
+    },
+    {
+      "id": "FRS-V-0419",
+      "make": {
+        "id": "FRS-B-0092",
+        "name": "TVR"
+      },
+      "name": "Cerbera",
+      "synonyms": [
+        "TVR Cerbera 4.2",
+        "TVR Cerbera 4.5",
+        "TVR Cerbera Speed Six"
+      ],
+      "vehicle_type": "car",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "traits": [
+        "gasoline",
+        "manual",
+        "naturally_aspirated",
+        "piston",
+        "rwd"
+      ],
+      "markets": [
+        "UK"
+      ],
+      "notes": "British 2+2 coupe sports car built 1996-2006 (en.wikipedia.org:TVR Cerbera, pageid=4610275, revid=1391313120, CC BY-SA 4.0)."
     }
   ]
 }
